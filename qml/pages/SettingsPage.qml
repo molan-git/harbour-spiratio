@@ -90,7 +90,7 @@ Page {
                     Settings.setValue("soundOut", page.soundNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundOut", "bell2"))
+                    var idx = page.soundNames.indexOf(Settings.value("soundOut", "gong2"))
                     currentIndex = (idx >= 0) ? idx : 1
                 }
             }
@@ -112,7 +112,7 @@ Page {
                     Settings.setValue("soundHold", page.soundNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundHold", "gong1"))
+                    var idx = page.soundNames.indexOf(Settings.value("soundHold", "gong3"))
                     currentIndex = (idx >= 0) ? idx : 2
                 }
             }

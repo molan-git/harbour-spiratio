@@ -47,6 +47,10 @@
         <source>A breathing companion and exercise application, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.</source>
         <translation>Eine Atem- und Übungs-App mit einer Auswahl bewährter Atemtechniken, die hilft, Stress abzubauen, Ruhe zu finden, zu meditieren und Entspannung zu erreichen.</translation>
     </message>
+    <message>
+        <source>License</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>CoverPage</name>
