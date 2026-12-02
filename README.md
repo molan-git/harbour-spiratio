@@ -4,9 +4,9 @@
 
 ## About
 
-Spiratio is a personal breathing companion for Sailfish OS, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve deep relaxation.
+Spiratio is a breathing companion and exercise application for Sailfish OS, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.
 
-Explore a variety of predefined breathing patterns or create your own. Follow your breathing in real time with a live breathing graph, with optional audio cues to guide each session. 
+Explore a variety of predefined breathing patterns or create your own. Follow your breathing in real time with a live breathing graph, with optional audio cues to guide each session. Designed to work alongside most other audio applications.
 
 ## Features
 
