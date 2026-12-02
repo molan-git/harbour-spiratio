@@ -1,6 +1,6 @@
 Name:       harbour-spiratio
 
-Summary:    Spiratio
+Summary:    A breathing exercise app.
 Version:    0.5.0
 Release:    1
 License:    LICENSE
