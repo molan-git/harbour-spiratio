@@ -16,7 +16,7 @@ CoverBackground {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: cover.session === null ? -Theme.paddingLarge * 2
                                                                   : -Theme.paddingLarge
-            spacing: Theme.paddingMedium * 0.7
+            spacing: Theme.paddingSmall
             width: parent.width - 2 * Theme.paddingLarge
 
             Label {
@@ -66,6 +66,7 @@ CoverBackground {
             Label {
                 anchors.horizontalCenter: parent.horizontalCenter
                 visible: cover.session !== null
+                transform: Translate { y: -Theme.paddingSmall * 0.5 }
                 text: cover.session && cover.session.finished
                       ? qsTr("Finished")
                       : (cover.session ? cover.session.coverTimeText : "")
