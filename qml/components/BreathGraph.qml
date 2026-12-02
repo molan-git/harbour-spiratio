@@ -3,9 +3,10 @@ import Sailfish.Silica 1.0
 
 /*
  * Draws one full breathing cycle as a line:
- *   inhale = rising line, exhale = falling line, hold = horizontal line.
+ * inhale = rising line, exhale = falling line, hold = horizontal line.
  * A dot travels along the line showing the current position in the cycle.
  */
+
 Canvas {
     id: canvas
 

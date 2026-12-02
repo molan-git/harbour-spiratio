@@ -19,6 +19,7 @@ SOURCES += \
     src/main.cpp
 
 DISTFILES += \
+    qml/components/PlaySessionBar.qml \
     qml/cover/CoverPage.qml \
     qml/harbour-spiratio.qml \
     qml/js/translations.js \

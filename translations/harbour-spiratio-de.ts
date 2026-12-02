@@ -118,14 +118,6 @@
         <translation>Spiratio</translation>
     </message>
     <message>
-        <source>Duration</source>
-        <translation>Dauer</translation>
-    </message>
-    <message>
-        <source>Session length</source>
-        <translation>Sitzungsdauer</translation>
-    </message>
-    <message>
         <source>Breathing patterns</source>
         <translation>Atemmuster</translation>
     </message>
@@ -147,14 +139,6 @@
     </message>
     <message>
         <source>Add custom breathing pattern</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Ends automatically after %1 minutes</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Runs until you stop it</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -203,6 +187,13 @@
     <message>
         <source>Set a hold to 0 to skip it.</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>PlaySessionBar</name>
+    <message>
+        <source>Session length</source>
+        <translation type="unfinished">Sitzungsdauer</translation>
     </message>
 </context>
 <context>
@@ -284,6 +275,10 @@
     </message>
     <message>
         <source>Breathing patterns restored</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sounds</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
