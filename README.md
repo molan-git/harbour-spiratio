@@ -6,14 +6,14 @@
 
 Spiratio is a breathing companion and exercise application for Sailfish OS, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.
 
-Explore a variety of predefined breathing patterns or create your own. Follow your breathing in real time with a live breathing graph, with optional audio cues to guide each session. Designed to work alongside most other audio applications.
+Explore a variety of predefined breathing patterns or create your own. Follow your breathing in real time with a live breathing graph, with optional audio cues to guide each session.
 
 ## Features
 
 - Predefined breathing patterns (box breathing, 4-7-8, diaphragmatic, and more)
 - Custom patterns with a built-in pattern editor
 - Real-time breath graph animation
-- Audio cues on phase transitions (mixes with other audio, does not interrupt media playback)
+- Audio cues (gong or voice) on phase transitions (mixes with other audio, does not interrupt media playback)
 - Flexible session durations: 1 to 30 minutes, or endless
 
 ## Download
