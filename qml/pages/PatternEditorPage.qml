@@ -67,7 +67,7 @@ Dialog {
             // optional description
             description: desc,
             tag: PatternsDB.tagFromPhases(phases),
-            benefit: qsTr("Custom"),
+            benefit: "",
             phases: phases
         }
 

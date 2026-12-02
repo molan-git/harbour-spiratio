@@ -44,7 +44,7 @@ Page {
         else if (pattern.description && pattern.description.length > 0)
             b = pattern.description
         else
-            b = pattern.benefit ? pattern.benefit : qsTr("Custom")
+            b = pattern.benefit ? pattern.benefit : qsTr("Custom breathing pattern")
         return "(" + pattern.tag + ") – " + b
     }
 
@@ -54,7 +54,6 @@ Page {
             running = true
             cueCurrent()
         } else if (status === PageStatus.Inactive) {
-            // another page was pushed on top of us: stop ticking and cueing
             running = false
         }
     }
@@ -119,7 +118,7 @@ Page {
     function finishSession() {
         running = false
         finished = true
-        playCue("done")   // "done" is intentionally silent in playCue for now
+        playCue("done")
     }
 
     // replay the exact same pattern with the same session length
@@ -158,7 +157,7 @@ Page {
         else if (type === "hold")
             name = Settings.value("soundHold", "gong3")
         else
-            return   // "done": silent for now, or add a dedicated sound later
+            return
 
         var e = effectFor(name)
         if (e && e.status === SoundEffect.Ready)
@@ -172,7 +171,7 @@ Page {
         if (name === "voiceIn") return voiceIn
         if (name === "voiceOut") return voiceOut
         if (name === "voiceHold") return voiceHold
-        return null   // unknown name → silence instead of a "wrong" sound
+        return null
     }
 
     function phaseLabel(type) {
@@ -193,7 +192,7 @@ Page {
                                                   : qsTr("Paused"))
     property string bigCount: finished ? "" : ("" + Math.ceil(phases.length ? phases[phaseIndex].s - phaseElapsed : 0))
     property string timeLine: durationMinutes > 0
-                              ? (finished ? "" : qsTr("%1 left").arg(fmtTime(durationMinutes * 60 - sessionElapsed)))
+                              ? (finished ? "" : fmtTime(durationMinutes * 60 - sessionElapsed))
                               : fmtTime(sessionElapsed)
 
     // time shown on the cover while this session is active
@@ -312,7 +311,7 @@ Page {
                         page.lastTick = 0
                         page.running = true
                         if (page.phaseElapsed === 0)
-                            page.cueCurrent()   // only cue if at the start of a phase
+                            page.cueCurrent()
                     }
                 }
             }

@@ -26,6 +26,6 @@ function trBenefit(id) {
     case "weil":            return qsTr("Sleep, deep calm")
     case "extendedexhale":  return qsTr("Quick calming")
     case "bhramari":        return qsTr("Vagal tone, lower pulse")
-    default:                return qsTr("Custom")
+    default:                return qsTr("Custom breathing pattern")
     }
 }

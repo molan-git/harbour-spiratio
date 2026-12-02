@@ -26,6 +26,7 @@ CoverBackground {
                 font.pixelSize: Theme.fontSizeLarge
             }
 
+            // Session pattern type label (e.g. 4-4-4-4)
             Label {
                 anchors.horizontalCenter: parent.horizontalCenter
                 visible: cover.session !== null && cover.session.pattern !== null
@@ -37,6 +38,7 @@ CoverBackground {
                 horizontalAlignment: Text.AlignHCenter
             }
 
+            // Coverlogo shown when no session started
             Image {
                 anchors.horizontalCenter: parent.horizontalCenter
                 width: parent.width * 0.65
@@ -63,6 +65,7 @@ CoverBackground {
                 dotRadius: Theme.paddingSmall
             }
 
+            // Shows session timer
             Label {
                 anchors.horizontalCenter: parent.horizontalCenter
                 visible: cover.session !== null

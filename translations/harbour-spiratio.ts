@@ -44,11 +44,11 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>A breathing companion which includes well-proven techniques, from quick stress relief to deep relaxation. Includes breath graph and optional audio cues.</source>
+        <source>Help translate the application into your language.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Help translate the application into your language.</source>
+        <source>A breathing companion and exercise application, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -152,13 +152,13 @@
         <source>Add custom breathing pattern</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Custom breathing pattern</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>PatternEditorPage</name>
-    <message>
-        <source>Custom</source>
-        <translation type="unfinished"></translation>
-    </message>
     <message>
         <source>Name</source>
         <translation type="unfinished"></translation>
@@ -226,19 +226,15 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 left</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Spiratio</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Custom</source>
+        <source>Session finished</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Session finished</source>
+        <source>Custom breathing pattern</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -308,10 +304,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Custom</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Morning Breathing</source>
         <translation type="unfinished"></translation>
     </message>
@@ -377,6 +369,10 @@
     </message>
     <message>
         <source>Vagal tone, lower pulse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom breathing pattern</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

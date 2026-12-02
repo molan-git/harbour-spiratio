@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1">
+<TS version="2.1" language="de" sourcelanguage="en">
 <context>
     <name>AboutPage</name>
     <message>
@@ -21,7 +21,7 @@
     </message>
     <message>
         <source>For small tips to support the project.</source>
-        <translation>Für eine kleine Spende, um das Projekt zu unterstützen.</translation>
+        <translation>Für kleine Spenden zur Unterstützung des Projekts.</translation>
     </message>
     <message>
         <source>Data protection</source>
@@ -29,11 +29,7 @@
     </message>
     <message>
         <source>This application works exclusively offline and requires permission to output audio. No data is collected.</source>
-        <translation>Die App funktioniert ausschließlich offline und benötigt nur die Berechtigung zur Audiowiedergabe. Es werden keine Daten erhoben.</translation>
-    </message>
-    <message>
-        <source>License</source>
-        <translation>Lizenz</translation>
+        <translation>Diese App funktioniert ausschließlich offline und benötigt nur die Berechtigung zur Audioausgabe. Es werden keine Daten erhoben.</translation>
     </message>
     <message>
         <source>Credits</source>
@@ -44,19 +40,19 @@
         <translation>Unterstützung</translation>
     </message>
     <message>
-        <source>A breathing companion which includes well-proven techniques, from quick stress relief to deep relaxation. Includes breath graph and optional audio cues.</source>
-        <translation type="unfinished"></translation>
+        <source>Help translate the application into your language.</source>
+        <translation>Hilf mit, die App in deine Sprache zu übersetzen.</translation>
     </message>
     <message>
-        <source>Help translate the application into your language.</source>
-        <translation type="unfinished"></translation>
+        <source>A breathing companion and exercise application, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.</source>
+        <translation>Eine Atem- und Übungs-App mit einer Auswahl bewährter Atemtechniken, die hilft, Stress abzubauen, Ruhe zu finden, zu meditieren und Entspannung zu erreichen.</translation>
     </message>
 </context>
 <context>
     <name>CoverPage</name>
     <message>
         <source>Finished</source>
-        <translation type="unfinished"></translation>
+        <translation>Fertig</translation>
     </message>
 </context>
 <context>
@@ -79,11 +75,11 @@
     </message>
     <message>
         <source>Files have been manually edited for use in this app under the</source>
-        <translation>Die Dateien wurden manuell für die Verwendung in dieser App bearbeitet. Lizenz:</translation>
+        <translation>Die Dateien wurden für die Verwendung in dieser App manuell bearbeitet und stehen unter der</translation>
     </message>
     <message>
         <source>Pixabay Content License</source>
-        <translation>Pixabay-Inhaltslizenz</translation>
+        <translation>Pixabay Content License</translation>
     </message>
 </context>
 <context>
@@ -142,30 +138,30 @@
     </message>
     <message>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausblenden</translation>
     </message>
     <message>
         <source>1 min</source>
-        <translation type="unfinished">30 Min. {1 ?}</translation>
+        <translation>1 Min.</translation>
     </message>
     <message>
         <source>Add custom breathing pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigenes Atemmuster hinzufügen</translation>
+    </message>
+    <message>
+        <source>Custom breathing pattern</source>
+        <translation>Eigenes Atemmuster</translation>
     </message>
 </context>
 <context>
     <name>PatternEditorPage</name>
-    <message>
-        <source>Custom</source>
-        <translation>Eigene</translation>
-    </message>
     <message>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
         <source>e.g. Evening calm</source>
-        <translation>z. B. Abendruhe</translation>
+        <translation>z. B. Abendliche Ruhe</translation>
     </message>
     <message>
         <source>Breath in (s)</source>
@@ -173,7 +169,7 @@
     </message>
     <message>
         <source>Hold after in (s)</source>
-        <translation>Halten nach Einatmen (s)</translation>
+        <translation>Halten nach dem Einatmen (s)</translation>
     </message>
     <message>
         <source>Breath out (s)</source>
@@ -181,30 +177,30 @@
     </message>
     <message>
         <source>Hold after out (s)</source>
-        <translation>Halten nach Ausatmen (s)</translation>
+        <translation>Halten nach dem Ausatmen (s)</translation>
     </message>
     <message>
         <source>Description (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung (optional)</translation>
     </message>
     <message>
         <source>e.g. Slow breathing to fall asleep</source>
-        <translation type="unfinished"></translation>
+        <translation>z. B. Langsames Atmen zum Einschlafen</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished"></translation>
+        <translation>Speichern</translation>
     </message>
     <message>
         <source>Set a hold to 0 to skip it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Setze eine Haltephase auf 0, um sie zu überspringen.</translation>
     </message>
 </context>
 <context>
     <name>PlaySessionBar</name>
     <message>
         <source>Session length</source>
-        <translation type="unfinished">Sitzungsdauer</translation>
+        <translation>Sitzungslänge</translation>
     </message>
 </context>
 <context>
@@ -226,20 +222,16 @@
         <translation>Pausiert</translation>
     </message>
     <message>
-        <source>%1 left</source>
-        <translation>Noch %1</translation>
-    </message>
-    <message>
         <source>Spiratio</source>
         <translation>Spiratio</translation>
     </message>
     <message>
-        <source>Custom</source>
-        <translation type="unfinished">Eigene</translation>
+        <source>Session finished</source>
+        <translation>Sitzung beendet</translation>
     </message>
     <message>
-        <source>Session finished</source>
-        <translation type="unfinished"></translation>
+        <source>Custom breathing pattern</source>
+        <translation>Eigenes Atemmuster</translation>
     </message>
 </context>
 <context>
@@ -266,118 +258,118 @@
     </message>
     <message>
         <source>Play sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Sounds abspielen</translation>
     </message>
     <message>
         <source>Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildschirm</translation>
     </message>
     <message>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Sonstiges</translation>
     </message>
     <message>
         <source>Restore hidden breathing patterns</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausgeblendete Atemmuster wiederherstellen</translation>
     </message>
     <message>
         <source>Breathing patterns restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Atemmuster wiederhergestellt</translation>
     </message>
     <message>
         <source>Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Sounds</translation>
     </message>
     <message>
         <source>Keep display on during sessions</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildschirm während Sitzungen anlassen</translation>
     </message>
 </context>
 <context>
     <name>translations</name>
     <message>
         <source>Physiological Sigh</source>
-        <translation>Physiologisches Seufzen</translation>
+        <translation>Physiologischer Seufzer</translation>
     </message>
     <message>
         <source>Box Breathing</source>
-        <translation>Box-Atmung</translation>
+        <translation>Boxatmung</translation>
     </message>
     <message>
         <source>Sama Vritti</source>
         <translation>Sama Vritti</translation>
     </message>
     <message>
-        <source>Custom</source>
-        <translation>Eigene</translation>
-    </message>
-    <message>
         <source>Morning Breathing</source>
-        <translation type="unfinished"></translation>
+        <translation>Morgenatmung</translation>
     </message>
     <message>
         <source>Quick Calm</source>
-        <translation type="unfinished"></translation>
+        <translation>Schnelle Ruhe</translation>
     </message>
     <message>
         <source>Coherent Breathing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kohärentes Atmen</translation>
     </message>
     <message>
         <source>Triangle Breathing</source>
-        <translation type="unfinished"></translation>
+        <translation>Dreiecksatmung</translation>
     </message>
     <message>
         <source>Weil Hybrid</source>
-        <translation type="unfinished"></translation>
+        <translation>Weil-Hybrid</translation>
     </message>
     <message>
         <source>Extended Exhale</source>
-        <translation type="unfinished"></translation>
+        <translation>Verlängertes Ausatmen</translation>
     </message>
     <message>
         <source>Bhramari</source>
-        <translation type="unfinished"></translation>
+        <translation>Bhramari</translation>
     </message>
     <message>
         <source>Morning activation</source>
-        <translation type="unfinished"></translation>
+        <translation>Morgendliche Aktivierung</translation>
     </message>
     <message>
         <source>Focus under pressure</source>
-        <translation type="unfinished"></translation>
+        <translation>Fokus unter Druck</translation>
     </message>
     <message>
         <source>Instant stress relief</source>
-        <translation type="unfinished"></translation>
+        <translation>Sofortige Stresslinderung</translation>
     </message>
     <message>
         <source>Acute calming</source>
-        <translation type="unfinished"></translation>
+        <translation>Akute Beruhigung</translation>
     </message>
     <message>
         <source>HRV, daily balance</source>
-        <translation type="unfinished"></translation>
+        <translation>HRV, täglicher Ausgleich</translation>
     </message>
     <message>
         <source>Simple grounding</source>
-        <translation type="unfinished"></translation>
+        <translation>Einfaches Grounding</translation>
     </message>
     <message>
         <source>Relaxation, slow heart rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Entspannung, langsamer Puls</translation>
     </message>
     <message>
         <source>Sleep, deep calm</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlaf, tiefe Ruhe</translation>
     </message>
     <message>
         <source>Quick calming</source>
-        <translation type="unfinished"></translation>
+        <translation>Schnelle Beruhigung</translation>
     </message>
     <message>
         <source>Vagal tone, lower pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Vagustonus, niedrigerer Puls</translation>
+    </message>
+    <message>
+        <source>Custom breathing pattern</source>
+        <translation>Eigenes Atemmuster</translation>
     </message>
 </context>
 </TS>

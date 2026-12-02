@@ -44,7 +44,7 @@ Page {
                 width: parent.width
                 horizontalAlignment: Text.AlignHCenter
 
-                text: qsTr("Version") + " 0.6.0"
+                text: qsTr("Version") + " 0.7.0"
 
                 color: Theme.secondaryHighlightColor
                 font.pixelSize: Theme.fontSizeSmall
@@ -54,7 +54,7 @@ Page {
                 width: parent.width - 2 * Theme.horizontalPageMargin
                 x: Theme.horizontalPageMargin
 
-                text: qsTr("A breathing companion which includes well-proven techniques, from quick stress relief to deep relaxation. Includes breath graph and optional audio cues.")
+                text: qsTr("A breathing companion and exercise application, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.")
 
                 color: Theme.highlightColor
                 font.pixelSize: Theme.fontSizeMedium

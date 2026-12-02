@@ -174,7 +174,9 @@ Page {
                             text: page.patterns[index].name + " (" + page.patterns[index].tag + ")"
                             description: page.patterns[index].description
                                          ? page.patterns[index].description
-                                         : page.patterns[index].benefit
+                                         : (page.patterns[index].benefit
+                                            ? page.patterns[index].benefit
+                                            : qsTr("Custom breathing pattern"))
                             onClicked: page.selectPattern(page.patterns[index].id)
                             onPressAndHold: patternItem.openMenu()
                         }
@@ -194,7 +196,7 @@ Page {
                 }
             }
 
-            Item { width: parent.width; height: Theme.paddingLarge + playSessionBar.height }
+            Item { width: parent.width; height: Theme.paddingSmall }
         }
         VerticalScrollDecorator {}
     }
