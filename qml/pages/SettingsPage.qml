@@ -42,7 +42,7 @@ Page {
 
             PageHeader { title: qsTr("Settings") }
 
-            SectionHeader { text: "Sounds" }
+            SectionHeader { text: qsTr("Sounds") }
 
             TextSwitch {
                 width: parent.width
@@ -68,7 +68,7 @@ Page {
                     Settings.setValue("soundIn", page.soundNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundIn", "bell1"))
+                    var idx = page.soundNames.indexOf(Settings.value("soundIn", "gong1"))
                     currentIndex = (idx >= 0) ? idx : 0
                 }
             }

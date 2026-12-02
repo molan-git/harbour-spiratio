@@ -81,7 +81,7 @@ CoverBackground {
     }
 
     CoverActionList {
-        enabled: cover.session !== null
+        enabled: cover.session !== null && !cover.session.finished
         CoverAction {
             iconSource: (cover.session && cover.session.running)
                          ? "image://theme/icon-cover-pause"
