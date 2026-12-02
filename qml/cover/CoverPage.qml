@@ -16,7 +16,7 @@ CoverBackground {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: cover.session === null ? -Theme.paddingLarge * 2
                                                                   : -Theme.paddingLarge
-            spacing: Theme.paddingMedium
+            spacing: Theme.paddingMedium * 0.7
             width: parent.width - 2 * Theme.paddingLarge
 
             Label {

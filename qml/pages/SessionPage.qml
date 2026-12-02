@@ -300,6 +300,8 @@ Page {
                                 ? "image://theme/icon-l-pause"
                                 : "image://theme/icon-l-play")
                 icon.width: Theme.iconSizeLarge
+                icon.height: Theme.iconSizeLarge
+                icon.fillMode: Image.PreserveAspectFit
 
                 onClicked: {
                     if (page.finished) {
