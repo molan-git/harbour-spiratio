@@ -14,7 +14,7 @@ Explore a variety of predefined breathing patterns or create your own. Follow yo
 - Custom patterns with a built-in pattern editor
 - Real-time breath graph animation
 - Audio cues on phase transitions (mixes with other audio, does not interrupt media playback)
-- Flexible session durations: 3 to 30 minutes, or endless
+- Flexible session durations: 1 to 30 minutes, or endless
 
 ## Download
 

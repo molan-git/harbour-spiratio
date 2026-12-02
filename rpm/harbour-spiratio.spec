@@ -1,7 +1,7 @@
-Name:       harbour-spiratio
+Name:       Spiratio
 
 Summary:    A breathing exercise app.
-Version:    0.5.0
+Version:    0.6.0
 Release:    1
 License:    GPL-3.0
 URL:        ttps://github.com/molan-git/harbour-spiratio

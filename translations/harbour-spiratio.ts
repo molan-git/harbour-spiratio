@@ -47,6 +47,17 @@
         <source>A breathing companion which includes well-proven techniques, from quick stress relief to deep relaxation. Includes breath graph and optional audio cues.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Help translate the application into your language.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CoverPage</name>
+    <message>
+        <source>Finished</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>CreditPage</name>
@@ -211,10 +222,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Session complete</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Paused</source>
         <translation type="unfinished"></translation>
     </message>
@@ -228,6 +235,10 @@
     </message>
     <message>
         <source>Custom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Session finished</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -262,10 +273,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Keep display on during session</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Other</source>
         <translation type="unfinished"></translation>
     </message>
@@ -279,6 +286,10 @@
     </message>
     <message>
         <source>Sounds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keep display on during sessions</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

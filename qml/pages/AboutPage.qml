@@ -44,7 +44,7 @@ Page {
                 width: parent.width
                 horizontalAlignment: Text.AlignHCenter
 
-                text: qsTr("Version") + " 0.5.0"
+                text: qsTr("Version") + " 0.6.0"
 
                 color: Theme.secondaryHighlightColor
                 font.pixelSize: Theme.fontSizeSmall
@@ -103,7 +103,6 @@ Page {
                 text: qsTr("Support")
             }
 
-            /*
             Label {
                 width: parent.width - 2 * Theme.horizontalPageMargin
                 x: Theme.horizontalPageMargin
@@ -119,13 +118,12 @@ Page {
                 width: parent.width * 0.8
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                text: "Hosted Weblate"
+                text: "Github"
 
                 onClicked: {
-                    Qt.openUrlExternally("https://hosted.weblate.org/)")
+                    Qt.openUrlExternally("https://github.com/molan-git/harbour-spiratio/tree/main/translations")
                 }
             }
-            */
 
             Label {
                 width: parent.width - 2 * Theme.horizontalPageMargin

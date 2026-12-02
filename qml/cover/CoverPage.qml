@@ -14,7 +14,8 @@ CoverBackground {
 
         Column {
             anchors.centerIn: parent
-            anchors.verticalCenterOffset: cover.session === null ? -Theme.paddingLarge : 0
+            anchors.verticalCenterOffset: cover.session === null ? -Theme.paddingLarge * 2
+                                                                  : -Theme.paddingLarge
             spacing: Theme.paddingMedium
             width: parent.width - 2 * Theme.paddingLarge
 
@@ -23,6 +24,17 @@ CoverBackground {
                 text: "Spiratio"
                 color: Theme.primaryColor
                 font.pixelSize: Theme.fontSizeLarge
+            }
+
+            Label {
+                anchors.horizontalCenter: parent.horizontalCenter
+                visible: cover.session !== null && cover.session.pattern !== null
+                text: cover.session && cover.session.pattern ? cover.session.pattern.tag : ""
+                color: Theme.secondaryColor
+                font.pixelSize: Theme.fontSizeMedium
+                elide: Text.ElideRight
+                width: parent.width
+                horizontalAlignment: Text.AlignHCenter
             }
 
             Image {
@@ -53,13 +65,14 @@ CoverBackground {
 
             Label {
                 anchors.horizontalCenter: parent.horizontalCenter
-                visible: cover.session !== null && cover.session.pattern !== null
-                text: cover.session && cover.session.pattern ? cover.session.pattern.tag : ""
-                color: Theme.secondaryColor
+                visible: cover.session !== null
+                text: cover.session && cover.session.finished
+                      ? qsTr("Finished")
+                      : (cover.session ? cover.session.coverTimeText : "")
+                color: cover.session && cover.session.finished
+                       ? Theme.secondaryColor
+                       : Theme.primaryColor
                 font.pixelSize: Theme.fontSizeMedium
-                elide: Text.ElideRight
-                width: parent.width
-                horizontalAlignment: Text.AlignHCenter
             }
         }
     }
@@ -89,6 +102,17 @@ CoverBackground {
             onTriggered: {
                 if (cover.session)
                     cover.session.running = !cover.session.running
+            }
+        }
+    }
+
+    CoverActionList {
+        enabled: cover.session !== null && cover.session.finished
+        CoverAction {
+            iconSource: "image://theme/icon-cover-refresh"
+            onTriggered: {
+                if (cover.session)
+                    cover.session.restartSession()
             }
         }
     }

@@ -29,6 +29,7 @@ DISTFILES += \
     qml/pages/PatternEditorPage.qml \
     qml/pages/SessionPage.qml \
     qml/components/BreathGraph.qml \
+    qml/images/icon-l-reload.avg \
     qml/js/patterns.js \
     qml/pages/SettingsPage.qml \
     rpm/harbour-spiratio.changes.in \

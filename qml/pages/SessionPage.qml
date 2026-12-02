@@ -122,6 +122,18 @@ Page {
         playCue("done")   // "done" is intentionally silent in playCue for now
     }
 
+    // replay the exact same pattern with the same session length
+    function restartSession() {
+        sessionElapsed = 0
+        phaseElapsed = 0
+        phaseIndex = 0
+        timeInCycle = 0
+        lastTick = 0
+        finished = false
+        running = true
+        cueCurrent()
+    }
+
     function cueCurrent() {
         if (phases.length > 0)
             cue(phases[phaseIndex])
@@ -176,13 +188,19 @@ Page {
         return (m < 10 ? "0" + m : m) + ":" + (r < 10 ? "0" + r : r)
     }
 
-    property string bigLabel: finished ? qsTr("Session complete")
+    property string bigLabel: finished ? qsTr("Session finished")
                                        : (running ? phaseLabel(phases.length ? phases[phaseIndex].t : "hold")
                                                   : qsTr("Paused"))
     property string bigCount: finished ? "" : ("" + Math.ceil(phases.length ? phases[phaseIndex].s - phaseElapsed : 0))
     property string timeLine: durationMinutes > 0
                               ? (finished ? "" : qsTr("%1 left").arg(fmtTime(durationMinutes * 60 - sessionElapsed)))
                               : fmtTime(sessionElapsed)
+
+    // time shown on the cover while this session is active
+    readonly property string coverTimeText: finished ? "0:00"
+                                             : (durationMinutes > 0
+                                                ? fmtTime(durationMinutes * 60 - sessionElapsed)
+                                                : fmtTime(sessionElapsed))
 
     SoundEffect {
         id: gong1
@@ -273,14 +291,20 @@ Page {
                 height: Theme.paddingLarge
             }
 
+            // Play, pause, reload session button
             IconButton {
                 anchors.horizontalCenter: parent.horizontalCenter
-                icon.source: page.running
-                             ? "image://theme/icon-l-pause"
-                             : "image://theme/icon-l-play"
-                visible: !page.finished
+                icon.source: page.finished
+                             ? "../images/icon-l-reload.svg"
+                             : (page.running
+                                ? "image://theme/icon-l-pause"
+                                : "image://theme/icon-l-play")
+                icon.width: Theme.iconSizeLarge
+
                 onClicked: {
-                    if (page.running) {
+                    if (page.finished) {
+                        page.restartSession()
+                    } else if (page.running) {
                         page.running = false
                     } else {
                         page.lastTick = 0
@@ -294,7 +318,7 @@ Page {
             Item { width: parent.width; height: Theme.paddingMedium }
         }
 
-        // BreathGraph fills remaining space
+        // BreathGraph fills remaining screen space
         Item {
             id: graphArea
             anchors.top: header.bottom

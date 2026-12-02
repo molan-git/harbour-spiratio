@@ -139,7 +139,7 @@ Page {
 
             TextSwitch {
                 width: parent.width
-                text: qsTr("Keep display on during session")
+                text: qsTr("Keep display on during sessions")
                 onCheckedChanged: Settings.setValue("keepDisplayOn", checked ? "true" : "false")
                 Component.onCompleted: checked = Settings.value("keepDisplayOn", "false") === "true"
             }
