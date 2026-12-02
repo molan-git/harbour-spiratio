@@ -1,10 +1,10 @@
-Name:       Spiratio
+Name:       harbour-spiratio
 
 Summary:    A breathing exercise app.
 Version:    0.6.0
 Release:    1
 License:    GPL-3.0
-URL:        ttps://github.com/molan-git/harbour-spiratio
+URL:        https://github.com/molan-git/harbour-spiratio
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 BuildRequires:  pkgconfig(sailfishapp) >= 1.0.2
@@ -15,15 +15,15 @@ BuildRequires:  pkgconfig(Qt5Multimedia)
 BuildRequires:  desktop-file-utils
 
 %description
-Short description of my Sailfish OS Application
-
+Spiratio guides you through breathing exercises with configurable
+patterns, session lengths and audio cues.
 
 %prep
 %setup -q -n %{name}-%{version}
 
 %build
 
-%qmake5 
+%qmake5
 
 %make_build
 
