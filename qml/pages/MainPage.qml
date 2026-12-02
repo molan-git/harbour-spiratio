@@ -92,8 +92,12 @@ Page {
     }
 
     SilicaFlickable {
-        anchors.fill: parent
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: parent.height - playSessionBar.height
         contentHeight: column.height
+        clip: true
 
         PullDownMenu {
             MenuItem {
