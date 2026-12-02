@@ -1,6 +1,6 @@
 Name:       harbour-spiratio
 
-Summary:    A breathing exercise app.
+Summary:    A breathing companion and exercise app.
 Version:    0.7.0
 Release:    1
 License:    GPL-3.0
@@ -15,8 +15,7 @@ BuildRequires:  pkgconfig(Qt5Multimedia)
 BuildRequires:  desktop-file-utils
 
 %description
-Spiratio guides you through breathing exercises with configurable
-patterns, session lengths and audio cues.
+Spiratio is a breathing companion and exercise application, offering a range of proven breathing techniques to help manage stress, find calm, meditate and achieve relaxation.
 
 %prep
 %setup -q -n %{name}-%{version}
