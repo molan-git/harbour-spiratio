@@ -6,8 +6,10 @@ import "../js/patterns.js" as PatternsDB
 Page {
     id: page
 
-    // sound file names shown in the combos, index matches the menu items
-    property var soundNames: ["gong1", "gong2", "gong3", "voiceIn", "voiceOut", "voiceHold"]
+    // selectable sounds per cue, index matches the menu items
+    property var inNames: ["gong1", "gong2", "gong3", "voiceIn"]
+    property var outNames: ["gong1", "gong2", "gong3", "voiceOut"]
+    property var holdNames: ["gong1", "gong2", "gong3", "voiceHold"]
     property int hiddenCount: 0
 
     onStatusChanged: {
@@ -60,15 +62,15 @@ Page {
                     MenuItem { text: "Gong 1" }
                     MenuItem { text: "Gong 2" }
                     MenuItem { text: "Gong 3" }
-                    MenuItem { text: "Breath in - Voice" }
+                    MenuItem { text: qsTr("Voice") }
                 }
                 onCurrentIndexChanged: {
                     if (currentIndex < 0)
                         return
-                    Settings.setValue("soundIn", page.soundNames[currentIndex])
+                    Settings.setValue("soundIn", page.inNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundIn", "gong1"))
+                    var idx = page.inNames.indexOf(Settings.value("soundIn", "gong1"))
                     currentIndex = (idx >= 0) ? idx : 0
                 }
             }
@@ -82,15 +84,15 @@ Page {
                     MenuItem { text: "Gong 1" }
                     MenuItem { text: "Gong 2" }
                     MenuItem { text: "Gong 3" }
-                    MenuItem { text: "Breath out - Voice" }
+                    MenuItem { text: qsTr("Voice") }
                 }
                 onCurrentIndexChanged: {
                     if (currentIndex < 0)
                         return
-                    Settings.setValue("soundOut", page.soundNames[currentIndex])
+                    Settings.setValue("soundOut", page.outNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundOut", "gong2"))
+                    var idx = page.outNames.indexOf(Settings.value("soundOut", "gong2"))
                     currentIndex = (idx >= 0) ? idx : 1
                 }
             }
@@ -104,15 +106,15 @@ Page {
                     MenuItem { text: "Gong 1" }
                     MenuItem { text: "Gong 2" }
                     MenuItem { text: "Gong 3" }
-                    MenuItem { text: "Hold - Voice" }
+                    MenuItem { text: qsTr("Voice") }
                 }
                 onCurrentIndexChanged: {
                     if (currentIndex < 0)
                         return
-                    Settings.setValue("soundHold", page.soundNames[currentIndex])
+                    Settings.setValue("soundHold", page.holdNames[currentIndex])
                 }
                 Component.onCompleted: {
-                    var idx = page.soundNames.indexOf(Settings.value("soundHold", "gong3"))
+                    var idx = page.holdNames.indexOf(Settings.value("soundHold", "gong3"))
                     currentIndex = (idx >= 0) ? idx : 2
                 }
             }

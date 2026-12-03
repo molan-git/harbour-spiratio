@@ -288,6 +288,10 @@
         <source>Keep display on during sessions</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Voice</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>translations</name>

@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>License</source>
-        <translation type="unfinished"></translation>
+        <translation>Lizenz</translation>
     </message>
 </context>
 <context>
@@ -287,6 +287,10 @@
     <message>
         <source>Keep display on during sessions</source>
         <translation>Bildschirm während Sitzungen anlassen</translation>
+    </message>
+    <message>
+        <source>Voice</source>
+        <translation>Stimme</translation>
     </message>
 </context>
 <context>

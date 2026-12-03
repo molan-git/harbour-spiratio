@@ -6,16 +6,19 @@ import Sailfish.Silica 1.0
  * Includes session duration selector and play button
  */
 
-DockedPanel {
+Item {
     id: playSessionBar
 
     property Item mainPage: null
 
     width: parent ? parent.width : 0
     height: Theme.itemSizeExtraLarge
+    x: 0
+    y: parent ? parent.height - height : 0
 
-    dock: Dock.Bottom
-    open: true
+    PanelBackground {
+        anchors.fill: parent
+    }
 
     ComboBox {
         id: durationCombo
